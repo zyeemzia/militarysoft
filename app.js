@@ -127,7 +127,7 @@
     host.innerHTML = MS.apps.map((a, n) => `
       <article class="app reveal" id="app-${esc(a.id)}">
         ${a.web ? '<span class="badge-web">WEB APP</span>' : ''}
-        <div class="app-top"><span class="app-ser">APP ${String(n + 1).padStart(2, '0')}</span><span class="app-ver">${esc(a.ver)}</span></div>
+        <div class="app-top"><span class="app-ser">APP ${String(n + 1).padStart(2, '0')}</span><span class="app-ver" data-ver="${n}">${esc(a.ver)}</span></div>
         ${a.shots.length
           ? `<button class="phone" type="button" data-app="${n}" aria-label="Open ${esc(a.name)} screenshots"><img src="${img('apps', a.shots[cover(a)][0])}" alt="${esc(a.shots[cover(a)][1])}" loading="lazy" data-cycle="${n}"></button>`
           : `<div class="phone" aria-hidden="true"><div class="feature-face"><b>${esc(a.name.replace('BD MIL ', ''))}</b>${(a.face || []).map(f => `<span>${esc(f)}</span>`).join('')}</div></div>`}
@@ -136,7 +136,7 @@
         <div class="tags">${(a.tags || []).map(t => `<span>${esc(t)}</span>`).join('')}</div>
         ${toolkit(a.tools, true)}
         <div class="meta">
-          <span>VERSION <b>${esc(a.ver)}</b></span>${a.shots.length ? `<span>SCREENS <b>${a.shots.length}</b></span>` : ''}${a.web ? '<span>RUNS IN <b>ANY BROWSER</b></span>' : '<span>PLATFORM <b>ANDROID</b></span>'}
+          <span>VERSION <b data-ver="${n}">${esc(a.ver)}</b></span>${a.shots.length ? `<span>SCREENS <b>${a.shots.length}</b></span>` : ''}${a.web ? '<span>RUNS IN <b>ANY BROWSER</b></span>' : '<span>PLATFORM <b>ANDROID</b></span>'}
         </div>
         <div style="display:flex;gap:16px;flex-wrap:wrap">
           ${a.shots.length ? `<button class="open" type="button" data-app="${n}">View all ${a.shots.length} screens</button>` : ''}
@@ -224,3 +224,18 @@
   contours(); themeSwitch(); renderStats(); renderSystems(); renderApps(); renderGlance(); reveal();
   const y = $('#year'); if (y) y.textContent = new Date().getFullYear();
 })();
+
+/* Live versions: each app's own release feed (the same one bdmil.zyeemzia.com uses) wins over the stored number. */
+(function () {
+  if (!window.MS || !MS.apps || !window.fetch) return;
+  MS.apps.forEach(function (a, n) {
+    if (!a.feed) return;
+    fetch(a.feed, { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+      var v = d && (d.versionName || d.version_name || d.latest_version || d.latestVersion || d.version);
+      if (!v || !/^[0-9][0-9.]*$/.test(String(v))) return;
+      a.ver = 'v' + v;
+      document.querySelectorAll('[data-ver="' + n + '"]').forEach(function (el) { el.textContent = a.ver; });
+    }).catch(function () {});
+  });
+})();
+

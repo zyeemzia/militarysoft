@@ -3,7 +3,7 @@
 window.MS = window.MS || {};
 MS.apps = [
   {
-    id: 'grconverter', name: 'BD MIL GR Converter Pro', short: 'Grid & navigation engine', ver: 'v1.3.2',
+    id: 'grconverter', name: 'BD MIL GR Converter Pro', short: 'Grid & navigation engine', ver: 'v1.3.4', feed: 'https://raw.githubusercontent.com/zyeemzia/grconverterpro-distr/refs/heads/main/update.json',
     tagline: 'Grid references on BD map sheets, in one tap.',
     summary: 'Convert Lat/Long to 6-figure GRs on Bangladesh map sheets and back, then track, follow routes, drop waypoints and send a tactical report — on satellite imagery that keeps working offline.',
     tags: ['Lat/Long ⇄ GR', 'BD map sheets', 'Live tracker', 'Route follow', 'Waypoints & range', 'Tactical report', 'Offline maps'],
@@ -11,7 +11,7 @@ MS.apps = [
     shots: [['grcp-01-launch', 'Launch screen'], ['grcp-02-latlong-gr', 'Lat/Long to GR with the BD map sheet, pinned on the map'], ['grcp-03-gr-latlong', 'GR and map sheet back to Lat/Long'], ['grcp-04-tracker', 'Tracker: distance, live pace, speed and time'], ['grcp-05-follow', 'Guided route follow with checkpoint alerts'], ['grcp-06-waypoints', 'Waypoints: save pins, vectors and live target range'], ['grcp-07-report', 'Tactical report with GPS, save and send'], ['grcp-08-full-map', 'Full-screen satellite map with sun and moon times']]
   },
   {
-    id: 'abbr', name: 'BD MIL ABBR', short: 'Defence dictionary', ver: 'v1.2.0',
+    id: 'abbr', name: 'BD MIL ABBR', short: 'Defence dictionary', ver: 'v1.2.2', feed: 'https://raw.githubusercontent.com/zyeemzia/bd-mil-abbr-releases/main/version.json',
     tagline: 'The defence terminology dictionary in your pocket.',
     summary: 'Every defence abbreviation, offline, in one tap — with tactical symbols, flashcards and a text tool that expands a whole paragraph.',
     tags: ['2,651 terms', 'Smart & A–Z search', 'Tactical symbols', 'Text tool', 'Flashcards', 'Light & dark'],
@@ -19,7 +19,7 @@ MS.apps = [
     shots: [['bdabbr-01-launch', 'Launch screen'], ['bdabbr-02-database', 'Smart search with abbreviation of the day, compass, clock and stopwatch'], ['bdabbr-03-a-z', 'A–Z index with letter jump bar'], ['bdabbr-04-tactical-symbols', 'Tactical symbols: draw and save your own'], ['bdabbr-05-add-term', 'Add a new abbreviation'], ['bdabbr-06-text-tool', 'Text Tool: abbreviate or de-abbreviate a whole paragraph'], ['bdabbr-07-flashcards', 'Flashcards: learn terms with a running score'], ['bdabbr-08-menu', 'Menu: theme, text tool, flashcards, upload, export'], ['bdabbr-09-light-theme', 'Light theme'], ['bdabbr-10-suite', 'ZyeemZia Tactical Suite: the sister apps']]
   },
   {
-    id: 'wx', name: 'BD MIL WX', short: 'Weather & terrain', ver: 'v1.0.8',
+    id: 'wx', name: 'BD MIL WX', short: 'Weather & terrain', ver: 'v1.0.16', feed: 'https://raw.githubusercontent.com/zyeemzia/bdmilwx-distr/main/update.json',
     tagline: 'Weather read for the field, not the news.',
     summary: 'Live aviation weather for Bangladesh: airbase METARs, a 7-day tactical forecast, radar, satellite and wind map — on one screen.',
     tags: ['Live METAR', '7-day forecast', 'Radar & satellite', 'NWP charts', 'Wind map'],
@@ -27,7 +27,7 @@ MS.apps = [
     shots: [['bdwx-01-launch', 'Launch screen'], ['bdwx-02-home-metar', 'BAF live outlook and live METAR from the BD airbases'], ['bdwx-03-forecast', '7-day tactical forecast with the next 24 hours'], ['bdwx-04-info-radars', 'Latest weather tables and animated radars'], ['bdwx-05-weather-map', 'Meteorological info and the interactive wind map'], ['bdwx-06-nwp', 'NWP forecast chart'], ['bdwx-07-satellite', 'Satellite image']]
   },
   {
-    id: 'office', name: 'BD MIL OFFICE', short: 'Offline office', ver: 'v1.0.12',
+    id: 'office', name: 'BD MIL OFFICE', short: 'Offline office', ver: 'v1.0.14', feed: 'https://raw.githubusercontent.com/zyeemzia/bdmiloffice-distr/refs/heads/main/version.json',
     tagline: 'A nine-tab offline office for the orderly room.',
     summary: 'A complete office in your pocket: edit and sign PDFs, scan documents, write in Word and PowerPoint — in Bangla too — with no network.',
     tags: ['PDF edit & sign', 'Scanner', 'Word & PowerPoint', 'Bijoy Bangla', 'OCR intel scan', 'File parse'],
@@ -35,7 +35,7 @@ MS.apps = [
     shots: [['bdoffice-01-pdf-edit', 'PDF Edit: open a PDF to search, sign, merge or protect it'], ['bdoffice-02-scanner', 'Scanner: auto edges, crop & split, blank page finder, sign'], ['bdoffice-03-pext', 'Pext: extract the text of a PDF'], ['bdoffice-04-word', 'Word: .docx, .doc and Bijoy (SutonnyMJ) Bangla'], ['bdoffice-05-powerpoint', 'PowerPoint: present, edit and reorder slides'], ['bdoffice-06-database', 'Database: 2,651 entries with smart and A–Z search'], ['bdoffice-07-typewriter', 'Typewriter: raw intel in, cipher output out'], ['bdoffice-08-intel-scan', 'Intel Scan: OCR every page of a document'], ['bdoffice-09-file-parse', 'File Parse: extract and translate incoming files']]
   },
   {
-    id: 'morse', name: 'BD MIL Morse Code', short: 'Signal trainer', ver: 'v1.0.3',
+    id: 'morse', name: 'BD MIL Morse Code', short: 'Signal trainer', ver: 'v1.0.5', feed: 'https://raw.githubusercontent.com/zyeemzia/bd-mil-morse-releases/main/version.json',
     tagline: 'A signal key, a decoder and a training school.',
     summary: 'Send, receive and master Morse: transmit by sound, light or vibration, decode by hand or microphone, and train up the ranks.',
     tags: ['Sound · flash · vibrate', 'Straight key & paddles', 'Live decoder', 'Q-codes & prosigns', 'Koch trainer'],
@@ -52,7 +52,7 @@ MS.apps = [
     shots: [['abbrweb-mobile', 'BD MIL ABBR WEB on a phone'], ['abbrweb-desktop', 'The same app in a desktop browser']]
   },
   {
-    id: 'gadget', name: 'BD MIL GADGET', short: 'Tactical field suite', ver: 'v1.0.2',
+    id: 'gadget', name: 'BD MIL GADGET', short: 'Tactical field suite', ver: 'v1.0.5', feed: 'https://raw.githubusercontent.com/zyeemzia/bdmilgadget-distr/refs/heads/main/update.json',
     tagline: 'Fourteen field tools in one phone.',
     summary: 'Fourteen field tools on one phone: track, navigate by grid reference, take bearings, plan by sun and moon, signal and send reports.',
     tags: ['Tracker & follow', 'Lat/Long ⇄ GR', 'Compass & clinometer', 'Sun & moon', 'Field calc', 'Report formats', 'Corps tools'],
