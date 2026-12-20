@@ -1,6 +1,6 @@
 # ZyeemZia Military Software
 
-Portfolio site for the military software built by Zyeem Bin Zia: the unit systems (Signal Simulator, STMS, SRIMS, RTMS) and the BD MIL field app suite.
+Portfolio site for the military software built by Zyeem Bin Zia: the unit systems (Signal Simulator, STMS, SRIMS, RTMS, BDMAI) and the BD MIL field app suite.
 
 **Live:** https://militarysoft.zyeemzia.com/
 
